@@ -1,1 +1,0 @@
-[https://github.com/reussy/BedWars1058-WinStreak.wiki.git](https://github.com/reussy/BedWars1058-WinStreak.wiki.git)
