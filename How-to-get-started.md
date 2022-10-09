@@ -1,2 +1,2 @@
->MultiArena
+# MultiArena
 * Installation
