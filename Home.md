@@ -1,4 +1,5 @@
-![](https://imgur.com/ViwwdmY.png)
+![](https://imgur.com/TwCWljK.png)
+
 
 🎉Welcome to the BedWars1058-MapCommand 🗺 wiki 📒!
 
