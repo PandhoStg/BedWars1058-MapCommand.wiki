@@ -1,11 +1,13 @@
 ![](https://imgur.com/JWUEGLL.png)
 
 
-🎉Welcome to the BedWars1058-MapCommand 🗺 wiki 📒!
+> 🎉Welcome to the BedWars1058-MapCommand 🗺 wiki 📒!
 
-This is an addon plugin for the BedWars1058 Mini-game. You can see the name of the arena where you are
+![](https://imgur.com/XArXUsF.png)
 
-WITH FULLY CONFIGURABLE MESSAGES! AND "SOUND" ABILITY!
+**This is an addon plugin for the BedWars1058 Mini-game. You can see the name of the arena where you are**
+
+** WITH FULLY CONFIGURABLE MESSAGES! AND "SOUND" ABILITY!
 
 Images : 
 
