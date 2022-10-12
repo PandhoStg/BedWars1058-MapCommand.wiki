@@ -1,4 +1,4 @@
-![](https://imgur.com/TwCWljK.png)
+![](https://imgur.com/JWUEGLL.png)
 
 
 🎉Welcome to the BedWars1058-MapCommand 🗺 wiki 📒!
@@ -13,7 +13,7 @@ Images :
 
 -Supports-
 
-* Support Server Types: Muliarena, Shared
+* Support Server Types: Multiarena, Shared
 * Support Server Softwares: Spigot , Paper
 * Supports Server Versions: 1.8.x - 1.19.x
 > Requirements -
