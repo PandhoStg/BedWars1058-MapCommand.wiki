@@ -1,6 +1,6 @@
 
 # Plugin Folder
-![](https://imgur.com/TIiAZMm.png)
+![](https://imgur.com/tXxItZr.png)
 * plugins\BedWars1058\Addons\MapCommand
 
 ## config.yml
